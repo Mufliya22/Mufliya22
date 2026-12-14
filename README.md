@@ -1,5 +1,4 @@
-
--->Hey there! 👋 I'm Mufliya Kaunen
+Hey there! 👋 I'm Mufliya Kaunen
 
 💻 Computer Science Engineering Student | Aspiring Software Developer | AI/ML Enthusiast
 
